@@ -10,7 +10,7 @@ title: David Puelz, Ph.D.
 <div class="project-title">
 <a href="/merit-first/">Merit First: Simulating UATX Admissions at America's Top Universities</a>
 </div>
-<div class="project-meta">with Claude, <em>working paper</em> (2026)</div>
+<div class="project-meta">with Claude, <em>interactive simulation</em> (2026)</div>
 <div class="project-description">
 * <a href="/merit-first/">Interactive simulation</a>: set the SAT threshold, stress-test every assumption, and watch each Ivy-Plus and top-100 class change
 </div>
