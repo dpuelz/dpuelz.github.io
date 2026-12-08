@@ -2,6 +2,12 @@
 layout: default
 ---
 
+## Current Courses (UATX, Winter '27)
+<hr>
+
+* [MATH 101: Calculus](/MATH101-Calculus/)
+* [MATH 220: Probability](/MATH220-Probability/)
+
 ## Quantitative Reasoning I and II (UATX) (Fall '24 + Winter '25)
 <hr>
 Two-part sequence in the Intellectual Foundations program at The University of Austin.
